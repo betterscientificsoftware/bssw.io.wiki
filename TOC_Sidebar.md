@@ -1,5 +1,5 @@
-Home Page: Table of Contents
-============================
+Table of Contents
+=================
 
 <!--ts-->
    * [About Us](Documentation/WhoAreWe.md)
